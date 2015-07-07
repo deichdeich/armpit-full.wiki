@@ -8,7 +8,7 @@ As of this writing, `ad_phat_tools.py` (hereafter `apt`) has objects for:
 
 4) single age simulation (`apt.SingleAgeSimulation`)
 
-5) interpolation of a star's F336W, F475W, F814W magnitudes given age, metallicity, and extinction
+5) interpolation of a star's F336W, F475W, F814W magnitudes given mass, age, metallicity, and extinction
 (`apt.ArtificialInterpolatedMagnitudes`)
 
 #armpit
