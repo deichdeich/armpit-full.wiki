@@ -1,6 +1,6 @@
 As of this writing, `ad_phat_tools.py` (hereafter `apt`) has objects for: 
 
-1) reddening and metallicity (`apt.armpit`)
+1) reddening and metallicity of raw data (`apt.armpit`)
 
 2) plotting tools (`apt.armplot`)
 
