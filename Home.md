@@ -6,7 +6,7 @@ As of this writing, `ad_phat_tools.py` (hereafter `apt`) has objects for:
 
 3) a drawing tool used by `apt.armplot` (`apt.region_draw`)
 
-4) single age simulation (`apt.SingleAgeSimulation`)
+4) simulation of a population of a single age (`apt.SingleAgeSimulation`)
 
 5) interpolation of a star's F336W, F475W, F814W magnitudes given mass, age, metallicity, and extinction
 (`apt.ArtificialInterpolatedMagnitudes`)
