@@ -1,4 +1,4 @@
-As of this writing, `ad_phat_tools.py` (hereafter apt) has objects for: 
+As of this writing, `ad_phat_tools.py` (hereafter `apt`) has objects for: 
 
 1) reddening and metallicity (`apt.armpit`)
 
