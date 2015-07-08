@@ -58,8 +58,8 @@ This last line works exactly the same as armpit01.write_data() above, but it
 will contain more data from the simulation: mass, the colors before Av was added,
 the input Av, and the difference between the input Av and the retrieved Av.
 
-# `armplot`
-The `armplot` object is for viewing and interacting with data produced by `armpit`.  Its primary feature allows the user to draw arbitrary regions on a spatial map of the data and to recover statistics about these regions.
+# `armplot` and `skyselect`
+The `armplot` object and `skyselect` method are for viewing and interacting with data produced by `armpit`.  The primary feature allows the user to draw arbitrary regions on a spatial map of the data and to recover statistics about these regions.
 
 ##Example:
 
@@ -83,7 +83,16 @@ You can then click with the right mouse button to select arbitrary regions of da
 3: Cumulative histogram of metallicity
 
 4: Cumulative histogram of Av
+Pressing `ctrl` in addition to any one of these keys saves the associated plot out to a nice PDF.
+
 ![selected regions and their plots](https://www.dropbox.com/s/t3t5rkzjlycb4wt/Screen%20Shot%202015-06-18%20at%204.50.24%20PM.png?raw=1)
+
+There are other helpful keys:
+`w`: save the current set of regions as a pickle object.  The next time you want these exact regions, invoke the `skyselect` tool with the argument `apt_data_plot.skyselect(point_list='<PICKLE_FILENAME>')`
+
+`c`: clear all plots.  Clears the spatial plot of any lines drawn on it
+
+`a\ctrl+a`: draw\save all plots.
 
 This module is the one that undergoes the most change.
 
@@ -105,4 +114,3 @@ Any attempt to do a 4D interpolation inevitably crashed scipy's LinearNDInterpol
     > Magnitude in F336W: 1.07562730094
       Magnitude in F475W: 1.56553468202
       Magnitude in F814W: 1.6903108969
-
