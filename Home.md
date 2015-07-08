@@ -83,6 +83,7 @@ You can then click with the right mouse button to select arbitrary regions of da
 3: Cumulative histogram of metallicity
 
 4: Cumulative histogram of Av
+
 Pressing `ctrl` in addition to any one of these keys saves the associated plot out to a nice PDF.
 
 ![selected regions and their plots](https://www.dropbox.com/s/t3t5rkzjlycb4wt/Screen%20Shot%202015-06-18%20at%204.50.24%20PM.png?raw=1)
