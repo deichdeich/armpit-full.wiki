@@ -88,6 +88,7 @@ Pressing `ctrl` in addition to any one of these keys saves the associated plot o
 ![selected regions and their plots](https://www.dropbox.com/s/t3t5rkzjlycb4wt/Screen%20Shot%202015-06-18%20at%204.50.24%20PM.png?raw=1)
 
 There are other helpful keys:
+
 `w`: save the current set of regions as a pickle object.  The next time you want these exact regions, invoke the `skyselect` tool with the argument `apt_data_plot.skyselect(point_list='<PICKLE_FILENAME>')`
 
 `c`: clear all plots.  Clears the spatial plot of any lines drawn on it
