@@ -94,7 +94,7 @@ There are other helpful keys:
 
 `c`: clear all plots.  Clears the spatial plot of any lines drawn on it
 
-`a\ctrl+a`: draw\save all plots.
+`a/ctrl+a`: draw/save all plots.
 
 This module is the one that undergoes the most change.
 
