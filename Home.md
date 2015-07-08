@@ -104,7 +104,7 @@ This object returns the magnitude of a simulated star that is created by interpo
 
 It requires a huge directory of Padova isochrones in FITS format, whose downloading and conversion can be automated with the `IsochroneDownloader.py` script available in this repo.  It then grabs the two which closest approximate the requested age, interpolates them in mass-metallicity space, and finally takes a weighted average of the two derived values.
 
-Any attempt to do a 4D interpolation inevitably crashed scipy's LinearNDInterpolator. So instead I interpolate on the fly, which adds about 10 seconds every time a new interpolation is needed.  However, each new interpolation is stored in a dictionary, so you only need to do it once.  I tried picking the full dictionary, and that always resulted in a pickle object on the order of 15GB, so on-the-fly interpolation it is.
+Any attempt to do a 4D interpolation invariably crashed scipy's LinearNDInterpolator. So instead I interpolate on-the-fly, which adds about 10 seconds every time a new interpolation is needed.  However, each new interpolation is stored in a dictionary, so you only need to do it once.  I tried picking the full dictionary, and that always resulted in a pickle object on the order of 15GB, so on-the-fly interpolation it is.
 
 ##Example:
     > import ad_phat_tools as apt
