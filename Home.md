@@ -60,7 +60,7 @@ This last line works exactly the same as armpit01.write_data() above, but it
 will contain more data from the simulation: mass, the colors before Av was added,
 the input Av, and the difference between the input Av and the retrieved Av.
 
-It should be noted that this class is now deprecated, and users are encouraged to modify any existing code to use the new generalized `apt.simulator` class instead.
+*It should be noted that this class is now deprecated, and users are encouraged to modify any existing code to use the new generalized `apt.simulator` class instead.*
 
 # `armplot` and `skyselect`
 The `armplot` object and `skyselect` method are for viewing and interacting with data produced by `armpit`.  The primary feature allows the user to draw arbitrary regions on a spatial map of the data and to recover statistics about these regions.
