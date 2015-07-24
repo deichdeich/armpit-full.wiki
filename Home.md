@@ -126,7 +126,7 @@ A FITS table file.  The header contains four extra rows:
 
 **'RV_VALUE'**: Which Rv value was used to extinct the data if Av is included in the simulation
 
-**'COMMENTS'**: The value of the *comments* input parameter
+**'COMMENTS'**: The value of the *fits_comments* input parameter
 
 Columns:
 In order to make this output work nicely with the rest of `ad_phat_tools`, some extraneous columns are added to the output which make it look like PHAT data.
